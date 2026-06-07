@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-socketio
+langgraph
+langchain-openai
+langchain-anthropic
+cartesia
+deepgram-sdk
+elasticsearch
+python-dotenv
+websockets
+scikit-learn
+numpy
+pyautogui
+pyperclip
+pillow
